@@ -63,7 +63,7 @@ static int print_number(int n)
 }
 
 /**
- * _printf - prints text using c, s, percent, d, and i conversions
+ * _printf - prints text using c, s, %, d, and i conversions
  * @format: format string
  *
  * Return: number of characters printed, or -1 on failure
@@ -98,16 +98,7 @@ int _printf(const char *format, ...)
 
 		i++;
 		if (format[i] == '\0')
-		{
-			written = put_char('%');
-			if (written == -1)
-			{
-				va_end(args);
-				return (-1);
-			}
-			count += written;
 			break;
-		}
 
 		if (format[i] == 'c')
 		{
