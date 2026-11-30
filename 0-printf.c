@@ -1,7 +1,3 @@
-
-cd ~/holbertonschool-printf
-
-cat > 0-printf.c <<'EOF'
 #include <limits.h>
 #include <stdarg.h>
 #include <unistd.h>
